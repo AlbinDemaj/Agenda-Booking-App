@@ -1,0 +1,9 @@
+
+{
+  "name": "Agenda - Pro Booking System",
+  "description": "A versatile reservation and appointment management platform for businesses like barbers, restaurants, and medical clinics, featuring AI-assisted scheduling and profile management.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
